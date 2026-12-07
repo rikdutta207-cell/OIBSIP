@@ -14,4 +14,4 @@ A responsive static landing page built for **Level 1, Task 1** of the **Oasis In
 - CSS3 (Flexbox, Grid, Media Queries)
 
 ## Live Demo
-https://rikdutta207-cell.github.io/OIBSIP/WebDev-L1-LandingPage/ss
+https://rikdutta207-cell.github.io/OIBSIP/WebDev-L1-LandingPage/

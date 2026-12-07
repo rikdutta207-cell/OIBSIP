@@ -372,4 +372,29 @@ a {
   .nav-content {
     justify-content: center;
   }
+}/* Order Form */
+.order-box {
+  max-width: 560px;
+}
+
+.order-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.order-form input,
+.order-form select {
+  padding: 0.85rem 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+.order-form button {
+  border: none;
+  cursor: pointer;
 }
